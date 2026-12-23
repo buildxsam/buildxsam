@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hi, I'm Sam (`buildxsam`) 👋
 
-<!--
-**buildxsam/buildxsam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+13-year-old Python builder from India 🇮🇳 exploring **coding, Indian equity markets (NSE), and automated micro-products** with a *learn-to-earn* mindset.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Shipped Cloud Projects
+
+1. **📈 [Live NSE Stock Dashboard](https://streamlit.app)**
+   * Interactive web app built with **Python, Streamlit, and `yfinance`** featuring live NSE price charts and a Virtual Profit & Loss Calculator.
+2. **🚨 [NSE Target-Price Alert Bot](https://github.com)**
+   * Automated cloud microservice running on **GitHub Actions** every 30 mins during NSE market hours (9:15 AM – 3:30 PM IST) to push target buy-zone alerts via the **Telegram Bot API**.
+3. **☀️ [Morning NSE Market Brief Bot](https://github.com)**
+   * Scheduled weekday pre-market digest (8:45 AM IST) delivering **NIFTY 50 & SENSEX** snapshots plus curated Indian market headlines to Telegram.
+
+---
+
+### 🛠️ Tech Stack
+`Python` • `Streamlit` • `yfinance` • `REST APIs` • `GitHub Actions (CI/CD)` • `Pandas`
+
+*(Note: All tools are built strictly for educational and market-tracking purposes.)*
