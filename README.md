@@ -14,6 +14,8 @@
    * Scheduled weekday pre-market digest (8:45 AM IST) delivering **NIFTY 50 & SENSEX** snapshots plus curated Indian market headlines to Telegram.
 4. **💰 [India SIP & Wealth Compounding Calculator](https://buildxsam-sip-calculator.streamlit.app/)**
    * Interactive financial planner built with **Python, Streamlit, and Pandas** featuring Annual SIP Step-Up modeling, wealth growth area charts, and CSV export.
+5. **🚀 [India IPO & Listing Gain Estimator](https://buildxsam-ipo-estimator.streamlit.app/)**
+   * Interactive IPO calculator built with **Python, Streamlit, and Pandas** featuring SEBI Retail vs. HNI category checks, oversubscription allotment odds, and listing day scenarios.
 
 
 ---
