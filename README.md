@@ -1,4 +1,4 @@
-### Hi, I'm Sam (`buildxsam`) 👋
+### Hi, I'm Sam and Sandra (`buildxsam`) 👋
 
 13-year-old Python builder from India 🇮🇳 exploring **coding, Indian equity markets (NSE), and automated micro-products** with a *learn-to-earn* mindset.
 
