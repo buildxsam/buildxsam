@@ -12,6 +12,9 @@
    * Automated cloud microservice running on **GitHub Actions** every 30 mins during NSE market hours (9:15 AM – 3:30 PM IST) to push target buy-zone alerts via the **Telegram Bot API**.
 3. **☀️ [Morning NSE Market Brief Bot](https://github.com)**
    * Scheduled weekday pre-market digest (8:45 AM IST) delivering **NIFTY 50 & SENSEX** snapshots plus curated Indian market headlines to Telegram.
+4. **💰 [India SIP & Wealth Compounding Calculator](https://buildxsam-sip-calculator.streamlit.app/)**
+   * Interactive financial planner built with **Python, Streamlit, and Pandas** featuring Annual SIP Step-Up modeling, wealth growth area charts, and CSV export.
+
 
 ---
 
